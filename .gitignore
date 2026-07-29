@@ -1,0 +1,33 @@
+# OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Strem Harvester (Go)
+/src/stream-harvester-go/vendor/
+/src/stream-harvester-go/bin/
+
+# State Engin (.NET 10 / C#)
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Core Math Engin (Julia & R)
+/src/math-engine-juliar/Manifest.toml
+*.Rhistory
+*.Rdata
+
+# Web Frontend (TypeScript / Rspack)
+node_modules/
+dist/
+.rspack/
+*.log
+
+# Docker & Persistence
+/src/rb/data/
+*.env
+

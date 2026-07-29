@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Hegemonia.StateEngine/Hegemonia.StateEngine.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Hegemonia.Tests/Hegemonia.Tests.csproj" />
+  </Folder>
+</Solution>
