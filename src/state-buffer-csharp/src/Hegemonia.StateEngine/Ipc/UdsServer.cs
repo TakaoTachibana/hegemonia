@@ -21,6 +21,7 @@ public sealed class UdsServer {
 		}
 
 		using var serverSocket = new Socket(AddressFamily.Unix, SocketType.Stream, ProtocolType.Unspecified);
+		using var publisher = new CsdPublisher();
 		var endPoint = new UnixDomainSocketEndPoint(_socketPath);
 
 		serverSocket.Bind(endPoint);
@@ -64,6 +65,7 @@ public sealed class UdsServer {
 						if (lastTimeNs > 0) {
 							double intervalMs = (evt.TimestampNs - lastTimeNs) / 1_000.0;
 							csd.Push(intervalMs);
+							publisher.Publish(csd.AutocorrelationLag1, csd.Variance, (ulong)evt.TimestampNs);
 
 							if (eventCount % 100 == 0) {
 								Console.WriteLine($"[C# StateEngine] Events: {eventCount} | Type: {evt.EventType,-6 } | " +
