@@ -1,11 +1,21 @@
 {
-  "name": "web-frontend-ts",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "type": "commonjs"
+	"name": "web-frontend-ts",
+	"version": "1.0.0",
+	"description": "Hegemonia Realtime 3D Potential Surface Visualizer",
+	"scripts": {
+		"dev": "rspack serve",
+		"build": "rspack build"
+	},
+	"depencencies": {
+		"three": "^0.170.0"
+	},
+	"devDependencies": {
+		"@rspack/cli": "^1.1.0",
+		"@rspack/core": "^1.1.0",
+		"@types/three": "^0.170.0",
+		"typescript": "^5.6.0"
+	},
+	"dependencies": {
+		"three": "^0.185.1"
+	}
 }

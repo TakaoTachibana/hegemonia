@@ -2,7 +2,7 @@ using Pkg
 
 Pkg.activate(@__DIR__)
 
-required_pkgs = ["StochasticDiffEq"]
+required_pkgs = ["StochasticDiffEq", "HTTP", "JSON3"]
 for pkg in required_pkgs
 	if !haskey(Pkg.project().dependencies, pkg)
 		println("[Julia Setup] Installing missing packge: $pkg...")
