@@ -5,7 +5,7 @@ Pkg.activate(@__DIR__)
 required_pkgs = ["StochasticDiffEq", "HTTP", "JSON3"]
 for pkg in required_pkgs
 	if !haskey(Pkg.project().dependencies, pkg)
-		println("[Julia Setup] Installing missing packge: $pkg...")
+		println("[Julia Setup] Installing missing package: $pkg...")
 		Pkg.add(pkg)
 	end
 end
